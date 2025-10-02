@@ -1,0 +1,1 @@
+# Qayta-tiklanuvchi-energiya-manbalari-statistikasi
